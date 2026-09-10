@@ -16,7 +16,7 @@ cd my-react-app
 Initialise a new npm project with:
 
 ```bash
-npm init -y. #or npm init for a manual
+npm init
 ```
 
 This will create a `package.json` file with default settings.
@@ -28,7 +28,7 @@ This will create a `package.json` file with default settings.
 Install React and ReactDOM as dependencies:
 
 ```bash
-npm install react@latest react-dom@latest
+npm install react@18.3.1 react-dom@18.3.1
 ```
 
 ### 4. **Set Up a Build Tool**
