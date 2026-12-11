@@ -1,6 +1,6 @@
 {
-  "name": "my-react-app-manual",
-  "version": "1.0.3",
+  "name": "at2-react-app-manual",
+  "version": "1.0.4",
   "main": "index.js",
   "scripts": {
     "start": "webpack serve --mode development",
