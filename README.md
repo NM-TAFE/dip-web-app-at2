@@ -28,7 +28,7 @@ This will create a `package.json` file with default settings.
 Install React and ReactDOM as dependencies:
 
 ```bash
-npm install react@18.3.1 react-dom@18.3.1
+npm install react@19.3.1 react-dom@19.3.1
 ```
 
 ### 4. **Set Up a Build Tool**
@@ -116,7 +116,7 @@ Add basic HTML content to `public/index.html`:
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>React App</title>
+    <title>AT2 React App</title>
   </head>
   <body>
     <div id="root"></div>
